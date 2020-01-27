@@ -13,7 +13,7 @@ When it finds a name it displays  it on the grid along with the damage multiplie
 ![The overlay is in the top left](https://i.imgur.com/j1DVt4N.jpg)
 
 ## How do I use it?
-Run the program and it'll perform the magic for you :
+Run the program and it'll perform the magic for you
 
 ## Problems
 Currently it's only built to work with the **1920x1080** resolution.
